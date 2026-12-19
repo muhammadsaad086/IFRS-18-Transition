@@ -4,7 +4,7 @@
 |---|---|
 | **For** | Financial reporting, treasury, tax, payroll and investor relations staff at Saher Distributors Limited |
 | **Read with** | *IFRS 18 and Saher Distributors Limited* (the paper). Figures and terms agree with it |
-| **Status** | Draft 4 in Markdown, for approval before conversion to Word. 19 December 2026 |
+| **Status** | Final, 19 December 2026 |
 | **Figures** | Rs million. Saher is fictional. Figures come from the assignment brief unless marked *illustrative* |
 
 **Reading the citations.** "IFRS 18.47" is paragraph 47 of IFRS 18. The link opens the IFRS 18 text published by the European Commission, because the IASB's own PDF could not be read by the tool used here (it opens in a browser; see the references). "EY", "KPMG" and "PwC" references give printed page numbers. Full details are at the end.
@@ -387,18 +387,21 @@ Record each item with evidence, preparer, reviewer and date.
 ## 10. Checklist
 
 **Set-up**
+
 - [ ] Transition lead appointed and plan approved
 - [ ] Main business activity paper signed
 - [ ] All accounts mapped; exchange differences split by source
 - [ ] Function tags live and back-dated to 1 July 2026
 
 **Comparatives**
+
 - [ ] Each FY2027 quarter restated
 - [ ] FY2027 published under IAS 1 with a note on expected effect
 - [ ] FY2027 restated; profit before taxation and profit for the year agree to signed accounts
 - [ ] Reclassification column sums to zero
 
 **Notes**
+
 - [ ] Transition reconciliation covers every line
 - [ ] Function lines described
 - [ ] Goodwill line and third balance sheet considered
@@ -409,10 +412,12 @@ Record each item with evidence, preparer, reviewer and date.
 - [ ] MPM note, if needed: statement, explanation, calculation, reconciliation, tax and NCI effects
 
 **Cash flow**
+
 - [ ] Starts from operating profit
 - [ ] Interest and dividends moved; movements sum to zero
 
 **Governance**
+
 - [ ] Bank has confirmed the covenant basis in writing
 - [ ] Tax team has confirmed that the charge contains no levies
 - [ ] Audit committee has approved the judgement log

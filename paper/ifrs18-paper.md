@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | **Prepared for** | The Chief Financial Officer, for onward use by the audit committee |
-| **Status** | Draft 4 in Markdown, for approval before conversion to Word |
+| **Status** | Final |
 | **Date** | 19 December 2026 |
 | **Figures** | Rs million. Saher Distributors Limited is fictional. Figures come from the assignment brief; anything else is marked *illustrative* |
 
