@@ -3,11 +3,11 @@
 | | |
 |---|---|
 | **Prepared for** | The Chief Financial Officer, for onward use by the audit committee |
-| **Status** | Draft 2 in Markdown, for approval before conversion to Word |
+| **Status** | Draft 3 in Markdown, for approval before conversion to Word |
 | **Date** | 19 December 2026 |
 | **Figures** | Rs million. Saher Distributors Limited is fictional. Figures come from the assignment brief; anything else is marked *illustrative* |
 
-**Reading the citations.** "IFRS 18.47" means paragraph 47 of IFRS 18. The link opens AASB 18, the Australian text that incorporates IFRS 18 and follows its paragraph numbering, because the IASB's own copy needs a login. "EY p. 30", "KPMG p. 44" and "PwC p. 22" are printed page numbers in the firm guides. Full details are in the reference list.
+**Reading the citations.** "IFRS 18.47" means paragraph 47 of IFRS 18. The link opens AASB 18, the Australian text that incorporates IFRS 18 and follows its paragraph numbering, because the IASB's own copy needs a login. The Australian board states that a for-profit company complying with AASB 18 also complies with IFRS 18 ([AASB comparison](https://standards.aasb.gov.au/node/3710)). "EY p. 30", "KPMG p. 44" and "PwC p. 22" are printed page numbers in the firm guides. Full details are in the reference list.
 
 ## 1. Summary
 
@@ -17,6 +17,16 @@
 4. **The loan covenant still passes, with less room.** Once EBITDA is built on IFRS 18 operating profit, cover falls from 5.23 to 4.79 times against a minimum of 4. Headroom falls from 505 to 325.
 5. **Saher's EBITDA and Adjusted profit after tax, as calculated today, would become audited disclosures.**
 6. **The tax charge of 450 is treated as income tax** and stays outside operating profit, as management has confirmed (section 7).
+
+**What the audit committee must decide**
+
+| # | Decision | Proposed answer | Needed by |
+|---|---|---|---|
+| A | Adopt on the required date or early? | Required date, 1 July 2027 | January 2027 |
+| B | Accept the judgements on categories (sections 4.1 and 5)? | Yes | June 2027 |
+| C | Replace EBITDA in investor briefings? | Yes, with operating profit before depreciation and amortisation | June 2027 |
+| D | Retire Adjusted profit after tax? | Yes, unless investors rely on it | June 2027 |
+| E | Open talks with the bank on the covenant basis? | Yes | January 2027 |
 
 ## 2. Why the IASB issued IFRS 18, and its status in Pakistan
 
@@ -88,6 +98,10 @@ Saher presents expenses by function, so it must also disclose in one note the to
 ### 4.5 Cash flow statement (IAS 7)
 
 Under the indirect method, the starting point becomes operating profit ([IAS 7.18(b)](https://aasb.gov.au/admin/file/content105/c9/AASB18_06-24.pdf); [EY p. 137](https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/technical/ifrs-technical-resources/documents/ey-gl-ifrs-apply-ifrs-18-updated-v2-04-2026.pdf#page=138)). For a company like Saher, the choices disappear: interest paid is financing, and interest and dividends received are investing ([IAS 7.34A](https://aasb.gov.au/admin/file/content105/c9/AASB18_06-24.pdf)). Dividends paid are financing for every company ([IAS 7.33A](https://aasb.gov.au/admin/file/content105/c9/AASB18_06-24.pdf)).
+
+### 4.6 Balance sheet and earnings per share
+
+Goodwill, if material, becomes a separate balance sheet line ([IFRS 18.103(d)](https://aasb.gov.au/admin/file/content105/c9/AASB18_06-24.pdf); [KPMG p. 62](https://assets.kpmg.com/content/dam/kpmg/xx/pdf/2024/06/isg-first-impressions-presentation-and-disclosure-ifrs-18.pdf#page=64)). A third balance sheet is needed only if the change materially affects the opening balance sheet ([IFRS 18.37](https://aasb.gov.au/admin/file/content105/c9/AASB18_06-24.pdf)). None of Saher's reclassifications touches the balance sheet, so none is expected. Any extra earnings per share figure may use only an IFRS 18 subtotal or an MPM, and only in the notes ([IAS 33.73B](https://aasb.gov.au/admin/file/content105/c9/AASB18_06-24.pdf), [IAS 33.73C](https://aasb.gov.au/admin/file/content105/c9/AASB18_06-24.pdf)).
 
 ## 5. Saher's statement of profit or loss, restated
 
@@ -189,18 +203,27 @@ The rules may also move. In December 2026 the IASB proposed to admit tax charges
 | 6 | Retire Adjusted profit after tax unless investors rely on it. Its adjustment is about 21 after tax (2% of profit), and the audited note has a real cost. In EY's view, a measure dropped in the adoption year needs no explanatory note ([EY p. 136](https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/technical/ifrs-technical-resources/documents/ey-gl-ifrs-apply-ifrs-18-updated-v2-04-2026.pdf#page=137)). | June 2027 |
 | 7 | Have the audit committee approve the judgements in sections 4.1 and 5. | June 2027 |
 
+**Main risks**
+
+| Risk | Why it matters | Response |
+|---|---|---|
+| FY2027 data not captured by function | Comparatives cannot be completed | Recommendation 4, starting now |
+| Covenant headroom falls to 325 | Less room if trading weakens | Recommendation 2 |
+| Investors read the 180 fall as poor trading | Share price and trust | Publish the bridge in recommendation 5 |
+| A new measure appears in a briefing | An unplanned audited note | Financial reporting clears briefings first |
+
 ## 9. Questions where the sources are silent
 
 1. **How do depreciation (280) and employee benefits (1,150) split between cost of sales, distribution and administrative expenses?** IFRS 18 requires the split ([IFRS 18.83](https://aasb.gov.au/admin/file/content105/c9/AASB18_06-24.pdf)) and the brief gives totals only. How much of the 1,150 is WPPF is also needed.
 2. What credit terms apply to the foreign supplier, and is interest charged?
 3. Will SECP permit early application, or amend the Fourth Schedule to the Companies Act to match IFRS 18? I found nothing on either point.
-4. Does Saher publish adjusted earnings per share? Amended IAS 33 restricts which profit measures may be used ([EY p. 142](https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/technical/ifrs-technical-resources/documents/ey-gl-ifrs-apply-ifrs-18-updated-v2-04-2026.pdf#page=143)).
+4. Does Saher publish adjusted earnings per share? See section 4.6.
 
 ## References
 
 The web pages and PDFs of the IASB, AASB, SECP, ICAP and KPMG Pakistan were opened on 19 December 2026. The EY, KPMG and PwC guides were read from the copies in the project folder.
 
-1. **IFRS 18 and amended IAS 7.** International Accounting Standards Board, *IFRS 18 Presentation and Disclosure in Financial Statements*, April 2024. [Overview page](https://www.ifrs.org/issued-standards/list-of-standards/ifrs-18-presentation-and-disclosure-in-financial-statements/). Paragraphs read in Australian Accounting Standards Board, *AASB 18*, June 2024, whose Appendix D holds the IAS 7 amendments. [PDF](https://aasb.gov.au/admin/file/content105/c9/AASB18_06-24.pdf)
+1. **IFRS 18 and amended IAS 7.** International Accounting Standards Board, *IFRS 18 Presentation and Disclosure in Financial Statements*, April 2024. [Overview page](https://www.ifrs.org/issued-standards/list-of-standards/ifrs-18-presentation-and-disclosure-in-financial-statements/). Paragraphs read in Australian Accounting Standards Board, *AASB 18*, June 2024, whose Appendix D holds the amendments to IAS 7, IAS 33 and IAS 34. [PDF](https://aasb.gov.au/admin/file/content105/c9/AASB18_06-24.pdf)
 2. **S.R.O. 2444(I)/2025.** Securities and Exchange Commission of Pakistan, *Adoption of IFRS 18 and IFRS 19*, 12 December 2025. [SECP](https://www.secp.gov.pk/document/sro-2444-of-2025-adoption-of-ifrs-18-and-ifrs-19/?wpdmdl=63251)
 3. **ICAP Boards report.** Institute of Chartered Accountants of Pakistan, *Reports of the Boards 2025*, pp. 162–163. [PDF](https://icap.org.pk/view/?add=per%2Ficap%2Fannualreports%2F&file=Reports-of-the-Boards-2025.pdf)
 4. **ICAP tax guidance.** Institute of Chartered Accountants of Pakistan, *IAS 12 Application Guidance on Accounting for Minimum Taxes and Final Taxes*, May 2024. [PDF](http://www.icap.net.pk/wp-content/uploads/2024/05/IAS-12-Application-Guidance-on-Accounting-for-Minimum-Taxes-and-Final-Taxes.pdf)
@@ -213,7 +236,7 @@ The web pages and PDFs of the IASB, AASB, SECP, ICAP and KPMG Pakistan were open
 
 ## What could not be verified
 
-1. **The IASB's own text of IFRS 18.** It needs a login. I checked most paragraph numbers against AASB 18 and the rest against the firm guides. I did not compare AASB 18 with IFRS 18 word for word.
+1. **The IASB's own text of IFRS 18.** It needs a login. I read every cited paragraph in AASB 18 instead, and did not compare the two word for word.
 2. **The S.R.O. as a scanned document.** SECP's page opened and I read its contents as text, not as an image of the signed notification. Please open the link and confirm the number, date and effective date. I did not find a Gazette copy.
 3. **A public web link for the PwC Canada guide.** None was found, so the reference is to the copy in the project folder.
 4. **Management's confirmations** that the 450 is income tax and that 1,150 includes WPPF. I saw no supporting records.

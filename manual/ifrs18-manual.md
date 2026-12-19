@@ -4,10 +4,10 @@
 |---|---|
 | **For** | Financial reporting, treasury, tax, payroll and investor relations staff at Saher Distributors Limited |
 | **Read with** | *IFRS 18 and Saher Distributors Limited* (the paper). Figures and terms agree with it |
-| **Status** | Draft 2 in Markdown, for approval before conversion to Word. 19 December 2026 |
+| **Status** | Draft 3 in Markdown, for approval before conversion to Word. 19 December 2026 |
 | **Figures** | Rs million. Saher is fictional. Figures come from the assignment brief unless marked *illustrative* |
 
-**Reading the citations.** "IFRS 18.47" is paragraph 47 of IFRS 18. The link opens AASB 18, the Australian text that incorporates IFRS 18 and follows its paragraph numbering. "EY", "KPMG" and "PwC" references give printed page numbers. Full details are at the end.
+**Reading the citations.** "IFRS 18.47" is paragraph 47 of IFRS 18. The link opens AASB 18, the Australian text that incorporates IFRS 18 and follows its paragraph numbering. The Australian board states that a for-profit company complying with AASB 18 also complies with IFRS 18 ([AASB comparison](https://standards.aasb.gov.au/node/3710)). "EY", "KPMG" and "PwC" references give printed page numbers. Full details are at the end.
 
 ## 1. Four things to know first
 
@@ -35,6 +35,18 @@
 | **Jul–Sep 2028** | Prepare the first annual IFRS 18 financial statements, with FY2027 restated and reconciled. | CFO | Annual report |
 
 The three filing dates come from section 237 of the Companies Act: 30 days after the first and third quarters and 60 days after the second, with a limited scope review at the half year ([SECP](https://www.secp.gov.pk/company-formation/running-a-company/accounts/)). Confirm them each year. All other dates are proposals.
+
+**What goes to the audit committee, and when**
+
+| Meeting | Finance team brings | Committee is asked to |
+|---|---|---|
+| January 2027 | This timetable, the dry-run results and the covenant table (section 9) | Confirm adoption on 1 July 2027 and open bank talks |
+| April 2027 | Trial restatement of the first two quarters; progress on function tags | Challenge progress and resources |
+| June 2027 | Judgement log (section 9) and measure register (section 6.4) | Approve judgements and which measures to keep |
+| September 2027 | FY2027 accounts, the expected-effect note (section 6.7) and the restated year | Approve the note; review the restatement |
+| October 2027 | First IFRS 18 quarterly report and the investor bridge from 2,145 to 1,965 | Approve both together |
+
+Meeting months are proposals.
 
 ## 3. The steps at a glance
 
@@ -183,6 +195,9 @@ The illustration takes 50 of the 70 in workers' funds as WPPF and leaves 20 as W
 3. WPPF: take the charge from the ledger and show it in the workers' funds column. Keep WWF out of this total unless the auditors agree that it is an employee benefit.
 4. If an amount includes cost capitalised into inventory, say so and name the asset ([IFRS 18.B84](https://aasb.gov.au/admin/file/content105/c9/AASB18_06-24.pdf)).
 5. Agree each total to the asset, inventory and staff cost notes.
+6. If a cost serves two functions, use one consistent driver, such as headcount or floor space, and record it in the judgement log. If any allocation would be arbitrary, consider a separate line by nature instead ([IFRS 18.B80](https://aasb.gov.au/admin/file/content105/c9/AASB18_06-24.pdf)).
+
+**Also required:** a short description of the kinds of expense in each function line ([IFRS 18.82](https://aasb.gov.au/admin/file/content105/c9/AASB18_06-24.pdf)). *For example: "Distribution costs comprise delivery fleet running costs, sales staff costs and vehicle depreciation."*
 
 ### 6.4 New note: management-defined performance measures
 
@@ -218,6 +233,10 @@ The illustration takes 50 of the 70 in workers' funds as WPPF and leaves 20 as W
 - **Words to write for each measure:** what it tells users, why it is useful, how it is calculated ([IFRS 18.123](https://aasb.gov.au/admin/file/content105/c9/AASB18_06-24.pdf)).
 - **If a measure changes or stops,** explain why and restate comparatives ([IFRS 18.124](https://aasb.gov.au/admin/file/content105/c9/AASB18_06-24.pdf)). In EY's view a measure dropped in the adoption year needs no such note ([EY p. 136](https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/technical/ifrs-technical-resources/documents/ey-gl-ifrs-apply-ifrs-18-updated-v2-04-2026.pdf#page=137)).
 
+**Draft wording if EBITDA is kept** *(adapt and agree with the auditors)*
+
+> Saher uses EBITDA in its investor briefings. It is a management-defined performance measure. It gives management's view of one aspect of the company's performance and may not be comparable with measures of the same name used by others. Management considers it useful because it shows earnings, including returns on surplus funds, before financing, tax, depreciation and amortisation. It is operating profit plus depreciation, amortisation, profit on bank deposits and T-bills, and dividends from listed shares. It excludes the share of profit of the associate. Tax effects are calculated at the average rate for the year.
+
 **The paper recommends** replacing EBITDA with the 1,965 measure, under its full name, and retiring Adjusted profit after tax unless investors rely on it. The EBITDA label would rarely suit the new measure ([KPMG p. 44](https://assets.kpmg.com/content/dam/kpmg/xx/pdf/2024/06/isg-first-impressions-presentation-and-disclosure-ifrs-18.pdf#page=46)). If both proposals are approved, no MPM note is needed, provided no other MPM is published.
 
 ### 6.5 Confirm the tax charge is all income tax
@@ -226,6 +245,20 @@ The illustration takes 50 of the 70 in workers' funds as WPPF and leaves 20 as W
 2. **For FY2027 onwards, ask tax to confirm this again.** ICAP's guidance treats taxes under the final tax regime, and part of minimum tax, as levies ([ICAP](http://www.icap.net.pk/wp-content/uploads/2024/05/IAS-12-Application-Guidance-on-Accounting-for-Minimum-Taxes-and-Final-Taxes.pdf), pp. 4–5 and 8).
 3. **If a levy appears,** take it out of taxation. It would generally go to operating, the default category ([IFRS 18.52](https://aasb.gov.au/admin/file/content105/c9/AASB18_06-24.pdf)). Tell treasury, because covenant headroom falls by the same amount.
 4. **Watch the IASB.** Its December 2026 [exposure draft](https://www.ifrs.org/content/dam/ifrs/project/presentation-of-tax-charges-that-substitute-for-income-taxes/ed-iasb-2026-2-presentation-tax-charges.pdf) on tax charges that substitute for income tax is open for comment until 9 April 2027.
+
+### 6.6 Check the balance sheet and opening position
+
+1. Show goodwill as its own line if it is material ([IFRS 18.103(d)](https://aasb.gov.au/admin/file/content105/c9/AASB18_06-24.pdf); [KPMG p. 62](https://assets.kpmg.com/content/dam/kpmg/xx/pdf/2024/06/isg-first-impressions-presentation-and-disclosure-ifrs-18.pdf#page=64)). The brief mentions none.
+2. Decide whether a third balance sheet is needed. It is required only if the change has a material effect on the opening balance sheet ([IFRS 18.37](https://aasb.gov.au/admin/file/content105/c9/AASB18_06-24.pdf)). Moving income and expenses between lines has none.
+3. Restate comparatives in the notes as well as in the main statements ([IFRS 18.31](https://aasb.gov.au/admin/file/content105/c9/AASB18_06-24.pdf)).
+
+### 6.7 Disclose the expected effect in the June 2027 accounts
+
+**Draft wording** *(replace the FY2026 figures with FY2027)*
+
+> IFRS 18 replaces IAS 1 and will apply to the company from 1 July 2027, with comparatives restated. It will not change profit for the year. Investment income, now within operating profit, will move to the investing category. On that basis, operating profit for the year would have been Rs 1,665 million, not Rs 1,845 million. Interest paid will move to financing cash flows, and interest and dividends received to investing cash flows. The company is assessing its performance measures and the effect on its loan covenant.
+
+PwC expects such disclosure to become more specific as the date approaches (PwC p. 24).
 
 ## 7. Step 7: restate the cash flow statement
 
@@ -269,11 +302,37 @@ Four adjustments disappear. Today's layout is my reconstruction, so compare it w
 | 31 Dec 2027 | 3 and 6 months, 2027 and 2026 | 3 and 6 months to 31 Dec 2026 |
 | 31 Mar 2028 | 3 and 9 months, 2028 and 2027 | 3 and 9 months to 31 Mar 2027 |
 
+**Worked example: quarter to 30 September 2026 (all figures illustrative)**
+
+| Rs million | IAS 1 | Reclassified | IFRS 18 |
+|---|---:|---:|---:|
+| Revenue | 4,500 | – | 4,500 |
+| Cost of sales | (3,600) | – | (3,600) |
+| Distribution costs | (340) | – | (340) |
+| Administrative expenses | (155) | – | (155) |
+| Other income | 78 | (78) | – |
+| Gain on disposal of delivery vehicles | – | 8 | 8 |
+| Scrap sales | – | 25 | 25 |
+| Other expenses | (23) | 23 | – |
+| Workers' funds | – | (17) | (17) |
+| Exchange loss on supplier payables | – | (6) | (6) |
+| **Operating profit** | **460** | **(45)** | **415** |
+| Profit on bank deposits and T-bills | – | 35 | 35 |
+| Dividends from listed shares | – | 10 | 10 |
+| Share of profit of associate | 19 | – | 19 |
+| **Profit before financing and income taxes** | **n/a** | | **479** |
+| Finance costs | (102) | 102 | – |
+| Interest on borrowings | – | (87) | (87) |
+| Interest on lease liabilities | – | (15) | (15) |
+| **Profit before taxation** | **377** | **–** | **377** |
+| Taxation | (112) | – | (112) |
+| **Profit for the period** | **265** | **–** | **265** |
+
 **What changes in each report**
 
 1. **Headings.** Use the IFRS 18 headings and subtotals from the first quarter, even though the last annual report used IAS 1 ([IFRS 18.C4](https://aasb.gov.au/admin/file/content105/c9/AASB18_06-24.pdf); [EY p. 146](https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/technical/ifrs-technical-resources/documents/ey-gl-ifrs-apply-ifrs-18-updated-v2-04-2026.pdf#page=147)).
 2. **Reconciliations.** Give them line by line for both the quarter and the year to date ([IFRS 18.C5](https://aasb.gov.au/admin/file/content105/c9/AASB18_06-24.pdf); [EY p. 147](https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/technical/ifrs-technical-resources/documents/ey-gl-ifrs-apply-ifrs-18-updated-v2-04-2026.pdf#page=148)).
-3. **MPM note.** If any MPM relates to the interim period, include the full disclosures. Amended IAS 34 gives no relief from the reconciliation (IAS 34.16A(m), [EY p. 144](https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/technical/ifrs-technical-resources/documents/ey-gl-ifrs-apply-ifrs-18-updated-v2-04-2026.pdf#page=145); [KPMG p. 63](https://assets.kpmg.com/content/dam/kpmg/xx/pdf/2024/06/isg-first-impressions-presentation-and-disclosure-ifrs-18.pdf#page=65)).
+3. **MPM note.** If any MPM relates to the interim period, include the full disclosures. Amended IAS 34 gives no relief from the reconciliation ([IAS 34.16A(m)](https://aasb.gov.au/admin/file/content105/c9/AASB18_06-24.pdf); [EY p. 144](https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/technical/ifrs-technical-resources/documents/ey-gl-ifrs-apply-ifrs-18-updated-v2-04-2026.pdf#page=145); [KPMG p. 63](https://assets.kpmg.com/content/dam/kpmg/xx/pdf/2024/06/isg-first-impressions-presentation-and-disclosure-ifrs-18.pdf#page=65)).
 4. **Full-year reconciliation.** Not needed in quarterly reports; it belongs in the June 2028 annual statements (PwC p. 22).
 5. **Cash flow.** Apply the section 7 changes from the first quarter and restate the comparative.
 6. **Briefings.** Send each investor presentation to financial reporting before release. A new subtotal in a slide can create a new MPM.
@@ -315,6 +374,8 @@ Record each item with evidence, preparer, reviewer and date.
 
 **Notes**
 - [ ] Transition reconciliation covers every line
+- [ ] Function lines described
+- [ ] Goodwill line and third balance sheet considered
 - [ ] Five expenses shown by function and agreed to other notes
 - [ ] Measure register complete; each measure classed as MPM or not
 - [ ] MPM note, if needed: statement, explanation, calculation, reconciliation, tax and NCI effects
@@ -359,7 +420,7 @@ Record each item with evidence, preparer, reviewer and date.
 
 The web pages and PDFs of the IASB, AASB, SECP, ICAP and KPMG Pakistan were opened on 19 December 2026. The EY, KPMG and PwC guides were read from the copies in the project folder.
 
-1. **IFRS 18 and amended IAS 7.** International Accounting Standards Board, *IFRS 18 Presentation and Disclosure in Financial Statements*, April 2024. [Overview page](https://www.ifrs.org/issued-standards/list-of-standards/ifrs-18-presentation-and-disclosure-in-financial-statements/). Paragraphs read in Australian Accounting Standards Board, *AASB 18*, June 2024, whose Appendix D holds the IAS 7 amendments. [PDF](https://aasb.gov.au/admin/file/content105/c9/AASB18_06-24.pdf)
+1. **IFRS 18 and amended IAS 7.** International Accounting Standards Board, *IFRS 18 Presentation and Disclosure in Financial Statements*, April 2024. [Overview page](https://www.ifrs.org/issued-standards/list-of-standards/ifrs-18-presentation-and-disclosure-in-financial-statements/). Paragraphs read in Australian Accounting Standards Board, *AASB 18*, June 2024, whose Appendix D holds the amendments to IAS 7, IAS 33 and IAS 34. [PDF](https://aasb.gov.au/admin/file/content105/c9/AASB18_06-24.pdf)
 2. **S.R.O. 2444(I)/2025.** Securities and Exchange Commission of Pakistan, *Adoption of IFRS 18 and IFRS 19*, 12 December 2025. [SECP](https://www.secp.gov.pk/document/sro-2444-of-2025-adoption-of-ifrs-18-and-ifrs-19/?wpdmdl=63251)
 3. **ICAP tax guidance.** Institute of Chartered Accountants of Pakistan, *IAS 12 Application Guidance on Accounting for Minimum Taxes and Final Taxes*, May 2024. [PDF](http://www.icap.net.pk/wp-content/uploads/2024/05/IAS-12-Application-Guidance-on-Accounting-for-Minimum-Taxes-and-Final-Taxes.pdf)
 4. **Exposure draft.** International Accounting Standards Board, *IASB/ED/2026/2 Presentation of Tax Charges that Substitute for Income Taxes*, December 2026. [PDF](https://www.ifrs.org/content/dam/ifrs/project/presentation-of-tax-charges-that-substitute-for-income-taxes/ed-iasb-2026-2-presentation-tax-charges.pdf)
@@ -371,7 +432,7 @@ The web pages and PDFs of the IASB, AASB, SECP, ICAP and KPMG Pakistan were open
 
 ## What could not be verified
 
-1. **The IASB's own text of IFRS 18.** It needs a login. I checked most paragraph numbers against AASB 18 and the rest against the firm guides.
+1. **The IASB's own text of IFRS 18.** It needs a login. I read every cited paragraph in AASB 18 instead, and did not compare the two word for word.
 2. **The S.R.O. as a scanned document.** I read its contents as text on SECP's website. Open the link and confirm the number and date.
 3. **Management's confirmations** on the 450 and on WPPF. I saw no supporting records.
 4. **A public web link for the PwC Canada guide.** Use the copy in the project folder.
